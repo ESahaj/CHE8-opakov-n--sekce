@@ -1,0 +1,27 @@
+<section class="screen active" id="startScreen">
+<div class="intro">
+<h2>Vyber si kvíz</h2>
+<p>Nejdřív klikni na jeden z obdélníčků s tématem a zvol počet otázek. V každém tématu můžeš kombinovat textové otázky ABCD, otázky s obrázkem a ABCD i otázky s výběrem ze dvou obrázků. Okýnko Názvosloví otevře původní samostatnou hru.</p>
+<div class="settings">
+<div class="field count-field">
+<label>Počet otázek</label>
+<div aria-label="Počet otázek" class="count-options" role="radiogroup">
+<label><input name="questionCount" type="radio" value="5"/><span>5</span></label>
+<label><input checked="" name="questionCount" type="radio" value="10"/><span>10</span></label>
+<label><input name="questionCount" type="radio" value="20"/><span>20</span></label>
+<label><input name="questionCount" type="radio" value="all"/><span>Všechny</span></label>
+</div>
+</div>
+<div class="field topics-field">
+<div class="field-title">Okruhy</div>
+<div aria-label="Výběr okruhu" class="topic-tiles" id="topicTiles" role="radiogroup"></div>
+</div>
+<div class="field competition-field">
+<div class="field-title">Soutěže</div>
+<div aria-label="Výběr soutěže" class="competition-tiles" id="competitionTiles" role="radiogroup"></div>
+</div>
+<div class="topic-preview" id="topicPreview"></div>
+</div>
+<button class="btn btn-primary" id="startBtn">Spustit hru</button>
+</div>
+</section>
